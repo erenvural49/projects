@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eren Vural | Projeler</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f8f9fa;
+            color: #212529;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        header {
+            margin-bottom: 36px;
+            border-bottom: 1px solid #dee2e6;
+            padding-bottom: 16px;
+        }
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+        header p {
+            color: #6c757d;
+            margin-top: 6px;
+            font-size: 0.95rem;
+        }
+        .project-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .project-item {
+            background: #ffffff;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 18px 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+        .project-info h2 {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        .project-info p {
+            font-size: 0.9rem;
+            color: #6c757d;
+            margin-top: 2px;
+        }
+        .play-btn {
+            display: inline-block;
+            background-color: #212529;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 9px 18px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            white-space: nowrap;
+            transition: background-color 0.15s ease;
+        }
+        .play-btn:hover {
+            background-color: #495057;
+        }
+        .play-btn.disabled {
+            background-color: #adb5bd;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Eren Vural — Projeler & Oyunlar</h1>
+            <p>Geliştirdiğim ve canlıya aldığım mini oyunlar ve web projeleri.</p>
+        </header>
+
+        <main class="project-list">
+
+            <!-- ÖRNEK PROJE 1: Canlıya aldığın bir oyunu eklerken bu bloğu çoğalt -->
+            <div class="project-item">
+                <div class="project-info">
+                    <h2>Örnek Mini Oyun</h2>
+                    <p>Tarayıcıda oynanan kısa bir 2D oyun prototipi.</p>
+                </div>
+                <a href="#" target="_blank" class="play-btn">Oyna</a>
+            </div>
+
+            <!-- ÖRNEK PROJE 2: Henüz yayında olmayanlar için pasif buton örneği -->
+            <div class="project-item">
+                <div class="project-info">
+                    <h2>Yeni Proje (Yapım Aşamasında)</h2>
+                    <p>Çok yakında burada yayında olacak.</p>
+                </div>
+                <a href="#" class="play-btn disabled">Yakında</a>
+            </div>
+
+        </main>
+    </div>
+</body>
+</html>
